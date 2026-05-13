@@ -1,0 +1,9 @@
+opencv-python
+tqdm
+openai
+anthropic
+easydict
+pytz
+trimesh
+pyrender==0.1.33
+chumpy
